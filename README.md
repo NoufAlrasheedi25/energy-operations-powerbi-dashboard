@@ -2,6 +2,8 @@
 
 A business intelligence portfolio project focused on energy operations and maintenance performance. The dashboard brings operational data into one interactive report to help identify cost drivers, recurring faults, and outage trends.
 
+![Energy Operations Dashboard showing maintenance costs, outages and faults](./energy-dashboard-preview.webp)
+
 ## Business questions
 
 | Analysis area | Question |
@@ -75,7 +77,7 @@ Power BI · Power Query · DAX · Excel · Data cleaning · KPI analysis · Data
 
 Download the [Power BI report (.pbix)](./Energy%20Operations%20Dashboard.pbix) and open it in Power BI Desktop. Use the filters to explore the report by region, station, and maintenance type.
 
-The repository currently includes the report file and a documented raw-data quality audit. The original Excel workbook and dashboard preview are not yet included in the repository. The displayed dashboard KPI values and key findings are documented above.
+[Download the Excel practice workbook](./energy_operations_practice_dataset.xlsx) to review the raw records, data dictionary, practice plan, and business questions.
 
 ## Author
 
