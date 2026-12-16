@@ -19,6 +19,15 @@ A business intelligence portfolio project focused on energy operations and maint
 3. **Data visualization:** Built interactive report visuals and filters for Region, Station, and Maintenance Type.
 4. **Business interpretation:** Designed the report to support investigation of maintenance spending, reliability, and asset performance.
 
+## Dashboard KPIs
+
+- Total maintenance cost (SAR)
+- Average maintenance cost (SAR)
+- Recorded faults
+- Total outage hours
+
+The report also includes maintenance cost breakdowns by station and maintenance type, a monthly faults and outage hours chart, a regional fault comparison, and a scatter plot exploring asset age versus maintenance cost. Region, Station, and Maintenance Type slicers support interactive exploration, with a button to clear all slicers.
+
 ## Tools and skills
 
 Power BI · Power Query · DAX · Excel · Data cleaning · KPI analysis · Data visualization
