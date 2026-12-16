@@ -12,6 +12,22 @@ A business intelligence portfolio project focused on energy operations and maint
 | Regional performance | Which regions have the most recorded faults? |
 | Asset management | Is higher asset age associated with higher maintenance costs? |
 
+## Practice dataset and data quality
+
+The original Excel practice workbook contains **1,808 raw operational records and 12 fields**, covering January–December 2025. It includes a data dictionary, a practice plan, and business questions. The fields cover station and region, energy generation and consumption, faults, outage hours, maintenance costs and types, asset age, and planned maintenance.
+
+A review of the raw workbook identified:
+
+| Data quality issue | Raw count |
+| --- | ---: |
+| Duplicate Record_ID occurrences beyond the first | 8 |
+| Missing region values | 8 |
+| Missing outage hours | 11 |
+| Missing maintenance costs | 10 |
+| Negative maintenance costs | 3 |
+
+Station names also contain inconsistent capitalization and trailing spaces. These are raw-data audit observations, not the final cleaned dataset or dashboard KPI totals. The practice data should not be interpreted as actual utility-company performance.
+
 ## Analytical workflow
 
 1. **Data preparation:** Cleaned and organized the data in Power Query, reviewing missing values and data quality.
@@ -36,7 +52,7 @@ Power BI · Power Query · DAX · Excel · Data cleaning · KPI analysis · Data
 
 Download the [Power BI report (.pbix)](./Energy%20Operations%20Dashboard.pbix) and open it in Power BI Desktop. Use the filters to explore the report by region, station, and maintenance type.
 
-The repository currently includes the report file. A separate source dataset, screenshot preview, and documented numerical findings are not included.
+The repository currently includes the report file and a documented raw-data quality audit. The original Excel workbook and dashboard preview are not yet included in the repository; final dashboard KPI values are not yet documented.
 
 ## Author
 
