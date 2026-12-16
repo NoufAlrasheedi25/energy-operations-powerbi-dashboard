@@ -44,6 +44,29 @@ Station names also contain inconsistent capitalization and trailing spaces. Thes
 
 The report also includes maintenance cost breakdowns by station and maintenance type, a monthly faults and outage hours chart, a regional fault comparison, and a scatter plot exploring asset age versus maintenance cost. Region, Station, and Maintenance Type slicers support interactive exploration, with a button to clear all slicers.
 
+## Dashboard results | 2025
+
+The following values are taken from the dashboard with all slicers set to **All**. Values shown in millions or thousands are rounded as displayed in Power BI.
+
+| KPI | Dashboard value |
+| --- | ---: |
+| Total maintenance cost | SAR 8.89M |
+| Average maintenance cost | SAR 4.94K |
+| Total outage hours | 7.18K hours |
+| Recorded faults | 4K |
+
+### Key insights
+
+- **Maintenance cost:** Corrective maintenance is the largest displayed cost category (SAR 3.4M), followed by preventive maintenance (SAR 3.0M), emergency maintenance (SAR 1.8M), and inspection (SAR 0.7M).
+- **Regional reliability:** Among the displayed regions, Eastern has the most recorded faults (951), followed by Western (933), Central (890), and Northern (732).
+- **Station performance:** Riyadh North and Jeddah lead the displayed station comparison at approximately SAR 1.22M each.
+- **Monthly trends:** February has the highest displayed outage hours (701), while December has the highest displayed monthly fault count (325).
+- **Asset age:** The scatter plot shows substantial maintenance-cost variation across asset ages; the displayed trend line is only slightly upward. This visual alone does not establish causation.
+
+### Business recommendations
+
+Prioritize investigation of corrective maintenance spending, review recurring faults in the Eastern region, and investigate the operational factors behind the February outage peak. Evaluate maintenance costs alongside asset condition and operating context before making replacement or maintenance decisions.
+
 ## Tools and skills
 
 Power BI · Power Query · DAX · Excel · Data cleaning · KPI analysis · Data visualization
@@ -52,7 +75,7 @@ Power BI · Power Query · DAX · Excel · Data cleaning · KPI analysis · Data
 
 Download the [Power BI report (.pbix)](./Energy%20Operations%20Dashboard.pbix) and open it in Power BI Desktop. Use the filters to explore the report by region, station, and maintenance type.
 
-The repository currently includes the report file and a documented raw-data quality audit. The original Excel workbook and dashboard preview are not yet included in the repository; final dashboard KPI values are not yet documented.
+The repository currently includes the report file and a documented raw-data quality audit. The original Excel workbook and dashboard preview are not yet included in the repository. The displayed dashboard KPI values and key findings are documented above.
 
 ## Author
 
